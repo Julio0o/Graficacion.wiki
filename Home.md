@@ -1,1 +1,3 @@
-Welcome to the Graficacion wiki!
+# Welcome to the Graficacion wiki!
+## hola
+### diosito
